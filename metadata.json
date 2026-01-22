@@ -1,0 +1,7 @@
+{
+  "name": "Bang Han Lung Fist Dojo: Sumatra Timber Trial",
+  "description": "A high-octane 16-bit VGA-style arcade game where you test your martial arts speed against an endless wooden pillar.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
